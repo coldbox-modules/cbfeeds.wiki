@@ -1,0 +1,1 @@
+Atom was designed from the ground up as a vendor neutral alternative to the limited and confusing collection of RSS/RDF feed formats. Atom while very functional can be quite complex and so the adoption rate has been slower than expected. In December of 2005 the Atom Syndication Format was issued as a Proposed Standard in [IETF RFC 4287](http://www.ietf.org/rfc/rfc4287.txt).

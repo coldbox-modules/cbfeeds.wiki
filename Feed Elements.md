@@ -1,0 +1,1 @@
+A complete list of the elements usable in your feeds can be found at the [Feed Generator Elements](https://github.com/ColdBox/cbox-feeds/wiki/Feed-Generator-Elements) wiki entry.

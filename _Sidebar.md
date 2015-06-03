@@ -39,6 +39,6 @@
         * [Basel Elements](https://github.com/ColdBox/cbox-feeds/wiki/Base-Elements)
         * [Extension Elements](https://github.com/ColdBox/cbox-feeds/wiki/Extension-Elements)
         * [Obsolete Elements](https://github.com/ColdBox/cbox-feeds/wiki/Obsolete-Elements)
-    * [items](https://github.com/ColdBox/cbox-feeds/wiki)
+    * [items](https://github.com/ColdBox/cbox-feeds/wiki/items)
         * [Base Elements](https://github.com/ColdBox/cbox-feeds/wiki/Items:-Based-Elements)
         * [Extension Elements](https://github.com/ColdBox/cbox-feeds/wiki/Items:-Extension-Elements)

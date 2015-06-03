@@ -1,0 +1,1 @@
+This entry contains a complete list of all the ColdBox feedGenerator elements available for use. If you are after general information or tutorials on how to use the feedGenerator plug-in please visit the [Feed Generator](https://github.com/ColdBox/cbox-feeds/wiki/Feed-Reader) document instead.
